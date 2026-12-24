@@ -143,8 +143,8 @@ function Frame19387Mobile() {
 function Frame19411Mobile() {
   return (
     <div className="content-stretch flex gap-[8px] items-center pt-[24px] relative shrink-0" data-node-id="239:419">
-      <a className="block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://www.linkedin.com/in/korendovych/" target="_self" data-name="LinkedIn" data-node-id="239:420">
-        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium inset-0 leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:420;146:7055">
+      <a className="group block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://www.linkedin.com/in/korendovych/" target="_self" data-name="LinkedIn" data-node-id="239:420">
+        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium group-hover:font-['Montserrat:Bold',sans-serif] group-hover:font-bold inset-0 leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:420;146:7055">
           LinkedIn
         </p>
       </a>
@@ -159,8 +159,8 @@ function Frame19411Mobile() {
           </div>
         </div>
       </div>
-      <a className="block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://docs.google.com/document/d/1-ZFUAtMA6MbT8QOgNmAQiJ_vPgP6mVp4craZIbucfi8/edit?usp=sharing" target="_self" data-name="LinkedIn" data-node-id="239:422">
-        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium inset-[0_5.63%_0_0] leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:422;146:7055">
+      <a className="group block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://docs.google.com/document/d/1-ZFUAtMA6MbT8QOgNmAQiJ_vPgP6mVp4craZIbucfi8/edit?usp=sharing" target="_self" data-name="LinkedIn" data-node-id="239:422">
+        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium group-hover:font-['Montserrat:Bold',sans-serif] group-hover:font-bold inset-[0_5.63%_0_0] leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:422;146:7055">
           Resume
         </p>
       </a>
@@ -454,8 +454,8 @@ function Frame19424Tablet() {
 function Frame19411Tablet() {
   return (
     <div className="content-stretch flex gap-[8px] items-center pt-[24px] relative shrink-0" data-node-id="239:408">
-      <a className="block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://www.linkedin.com/in/korendovych/" target="_self" data-name="LinkedIn" data-node-id="239:409">
-        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium inset-0 leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:409;146:7055">
+      <a className="group block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://www.linkedin.com/in/korendovych/" target="_self" data-name="LinkedIn" data-node-id="239:409">
+        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium group-hover:font-['Montserrat:Bold',sans-serif] group-hover:font-bold inset-0 leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:409;146:7055">
           LinkedIn
         </p>
       </a>
@@ -470,8 +470,8 @@ function Frame19411Tablet() {
           </div>
         </div>
       </div>
-      <a className="block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://docs.google.com/document/d/1-ZFUAtMA6MbT8QOgNmAQiJ_vPgP6mVp4craZIbucfi8/edit?usp=sharing" target="_self" data-name="LinkedIn" data-node-id="239:411">
-        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium inset-[0_5.63%_0_0] leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:411;146:7055">
+      <a className="group block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://docs.google.com/document/d/1-ZFUAtMA6MbT8QOgNmAQiJ_vPgP6mVp4craZIbucfi8/edit?usp=sharing" target="_self" data-name="LinkedIn" data-node-id="239:411">
+        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium group-hover:font-['Montserrat:Bold',sans-serif] group-hover:font-bold inset-[0_5.63%_0_0] leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:411;146:7055">
           Resume
         </p>
       </a>
@@ -790,8 +790,8 @@ function Frame19424Desktop() {
 function Frame19411Desktop() {
   return (
     <div className="content-stretch flex gap-[8px] items-center pt-[24px] relative shrink-0" data-node-id="239:374">
-      <a className="block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://www.linkedin.com/in/korendovych/" target="_self" data-name="LinkedIn" data-node-id="239:375">
-        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium inset-0 leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:375;146:7055">
+      <a className="group block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://www.linkedin.com/in/korendovych/" target="_self" data-name="LinkedIn" data-node-id="239:375">
+        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium group-hover:font-['Montserrat:Bold',sans-serif] group-hover:font-bold inset-0 leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:375;146:7055">
           LinkedIn
         </p>
       </a>
@@ -806,8 +806,8 @@ function Frame19411Desktop() {
           </div>
         </div>
       </div>
-      <a className="block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://docs.google.com/document/d/1-ZFUAtMA6MbT8QOgNmAQiJ_vPgP6mVp4craZIbucfi8/edit?usp=sharing" target="_self" data-name="LinkedIn" data-node-id="239:377">
-        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium inset-[0_5.63%_0_0] leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:377;146:7055">
+      <a className="group block cursor-pointer h-[21px] relative before:absolute before:inset-y-[-12px] before:inset-x-0 shrink-0 w-[71px]" href="https://docs.google.com/document/d/1-ZFUAtMA6MbT8QOgNmAQiJ_vPgP6mVp4craZIbucfi8/edit?usp=sharing" target="_self" data-name="LinkedIn" data-node-id="239:377">
+        <p className="[word-break:break-word] absolute font-['Montserrat:Medium',sans-serif] font-medium group-hover:font-['Montserrat:Bold',sans-serif] group-hover:font-bold inset-[0_5.63%_0_0] leading-[1.3] text-[#3a63ec] text-[16px] text-left whitespace-nowrap" data-node-id="I239:377;146:7055">
           Resume
         </p>
       </a>
