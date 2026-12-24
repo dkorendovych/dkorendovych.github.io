@@ -37,17 +37,18 @@ react(),
       },
     },
     server: {
-      host: process.env.FIGMA_DEV_SERVER_HOST || '0.0.0.0',
-      port: parseInt(process.env.PORT || '8443'),
+      host: '0.0.0.0',
+      port: parseInt(process.env.PORT || '3000'),
       strictPort: true,
+      allowedHosts: true,
       // Tool files are separate from application source and must not trigger preview updates.
       watch: {
         ignored: ['**/.figma/**'],
       },
     },
     preview: {
-      host: process.env.FIGMA_DEV_SERVER_HOST || '0.0.0.0',
-      port: parseInt(process.env.PORT || '8443'),
+      host: '0.0.0.0',
+      port: parseInt(process.env.PORT || '3000'),
     },
   }
 })
