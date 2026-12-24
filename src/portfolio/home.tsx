@@ -281,7 +281,7 @@ function Frame19390Mobile2() {
   return (
     <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start relative shrink-0 text-[#242424] text-left w-full" data-node-id="252:551">
       <h2 className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[24px] whitespace-nowrap" data-node-id="252:552">
-        Data Catalog
+        Real Estate Platform
       </h2>
       <p className="font-['Montserrat:Regular',sans-serif] font-normal leading-[1.5] min-w-full relative shrink-0 text-[16px] w-[min-content]" data-node-id="252:553">
         Designed a real estate platform comprising a public portal and a custom internal CRM for lead management, while also managing a small development team.
