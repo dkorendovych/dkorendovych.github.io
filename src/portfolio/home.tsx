@@ -8,6 +8,35 @@ const imgMacMonitorAngle22 = "/assets/41709fb59ccab896e5c9e0491f442513063705a3.p
 const imgRectangle125 = "/assets/88df6e1ac3c9e64986a32a27b033b82e4cf29d3f.png";
 const imgFrame19430 = "/assets/41d5c34aa6d008b73c939fc54bbe9d182fa0be8b.png";
 
+const picCardGradients = {
+  designSystem: {
+    default: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(210,220,237,1)' offset='0.25'/><stop stop-color='rgba(167,186,221,1)' offset='0.5'/><stop stop-color='rgba(124,152,204,1)' offset='0.75'/><stop stop-color='rgba(81,118,188,1)' offset='1'/></radialGradient></defs></svg>\")",
+    hover: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(14.019 20.253 -31.796 3.966 314 105.5)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(203,211,227,1)' offset='0.25'/><stop stop-color='rgba(152,169,201,1)' offset='0.5'/><stop stop-color='rgba(102,127,174,1)' offset='0.75'/><stop stop-color='rgba(76,106,161,1)' offset='0.875'/><stop stop-color='rgba(51,85,148,1)' offset='1'/></radialGradient></defs></svg>\")",
+  },
+  realEstate: {
+    default: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(219,202,250,1)' offset='0.5'/><stop stop-color='rgba(184,150,246,1)' offset='1'/></radialGradient></defs></svg>\")",
+    hover: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(11.119 20.103 -29.876 0.71263 343 107)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(227,215,249,1)' offset='0.25'/><stop stop-color='rgba(201,177,245,1)' offset='0.5'/><stop stop-color='rgba(175,139,241,1)' offset='0.75'/><stop stop-color='rgba(148,100,237,1)' offset='1'/></radialGradient></defs></svg>\")",
+  },
+  investmentTool: {
+    default: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,229,250,1)' offset='0.5'/><stop stop-color='rgba(150,205,246,1)' offset='1'/></radialGradient></defs></svg>\")",
+    hover: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.969 22.603 -32.668 -0.96601 344.5 82)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(206,230,249,1)' offset='0.25'/><stop stop-color='rgba(158,207,245,1)' offset='0.5'/><stop stop-color='rgba(110,184,241,1)' offset='0.75'/><stop stop-color='rgba(62,161,237,1)' offset='1'/></radialGradient></defs></svg>\")",
+  },
+  dataCatalog: {
+    default: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,215,250,1)' offset='0.5'/><stop stop-color='rgba(150,177,246,1)' offset='1'/></radialGradient></defs></svg>\")",
+    hover: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(4.9192 22.103 -28.448 -7.6405 405 87)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(216,225,249,1)' offset='0.25'/><stop stop-color='rgba(178,196,244,1)' offset='0.5'/><stop stop-color='rgba(140,168,239,1)' offset='0.75'/><stop stop-color='rgba(102,139,234,1)' offset='1'/></radialGradient></defs></svg>\")",
+  },
+};
+
+function CardGradientHoverOverlay({ backgroundImage }: { backgroundImage: string }) {
+  return (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-0 rounded-[inherit] bg-size-[100%_100%] opacity-0 saturate-[1.15] transition-opacity duration-300 ease-out group-hover:opacity-100 motion-reduce:transition-none"
+      style={{ backgroundImage }}
+    />
+  );
+}
+
 type PicCardProps = {
   className?: string;
   property1?: "Default" | "Variant2";
@@ -16,8 +45,9 @@ type PicCardProps = {
 function PicCard({ className, property1 = "Default" }: PicCardProps) {
   const isVariant2 = property1 === "Variant2";
   return (
-    <div className={className || "h-[353px] relative rounded-[8px] w-[529px]"} style={isVariant2 ? { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(14.019 20.253 -31.796 3.966 314 105.5)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(203,211,227,1)' offset='0.25'/><stop stop-color='rgba(152,169,201,1)' offset='0.5'/><stop stop-color='rgba(102,127,174,1)' offset='0.75'/><stop stop-color='rgba(76,106,161,1)' offset='0.875'/><stop stop-color='rgba(51,85,148,1)' offset='1'/></radialGradient></defs></svg>\")" } : { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(210,220,237,1)' offset='0.25'/><stop stop-color='rgba(167,186,221,1)' offset='0.5'/><stop stop-color='rgba(124,152,204,1)' offset='0.75'/><stop stop-color='rgba(81,118,188,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-node-id={isVariant2 ? "252:306" : "252:304"}>
-      <div className="flex flex-row items-center justify-center size-full">
+    <div className={`${className || "h-[353px] relative rounded-[8px] w-[529px]"} overflow-hidden`} style={{ backgroundImage: isVariant2 ? picCardGradients.designSystem.hover : picCardGradients.designSystem.default }} data-node-id={isVariant2 ? "252:306" : "252:304"}>
+      {!isVariant2 && <CardGradientHoverOverlay backgroundImage={picCardGradients.designSystem.hover} />}
+      <div className="relative z-10 flex flex-row items-center justify-center size-full">
         <div className="content-stretch flex items-center justify-center p-[32px] relative size-full">
           <div className="aspect-[342/225] h-full relative shrink-0" data-name="M-Design System" data-node-id={isVariant2 ? "253:1093" : "253:1091"}>
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -38,8 +68,9 @@ type PicCard1Props = {
 function PicCard1({ className, property1 = "Default" }: PicCard1Props) {
   const isVariant2 = property1 === "Variant2";
   return (
-    <div className={className || "h-[353px] relative rounded-[8px] w-[529px]"} style={isVariant2 ? { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(11.119 20.103 -29.876 0.71263 343 107)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(227,215,249,1)' offset='0.25'/><stop stop-color='rgba(201,177,245,1)' offset='0.5'/><stop stop-color='rgba(175,139,241,1)' offset='0.75'/><stop stop-color='rgba(148,100,237,1)' offset='1'/></radialGradient></defs></svg>\")" } : { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(219,202,250,1)' offset='0.5'/><stop stop-color='rgba(184,150,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-node-id={isVariant2 ? "252:315" : "252:313"}>
-      <div className="flex flex-row items-center justify-center size-full">
+    <div className={`${className || "h-[353px] relative rounded-[8px] w-[529px]"} overflow-hidden`} style={{ backgroundImage: isVariant2 ? picCardGradients.realEstate.hover : picCardGradients.realEstate.default }} data-node-id={isVariant2 ? "252:315" : "252:313"}>
+      {!isVariant2 && <CardGradientHoverOverlay backgroundImage={picCardGradients.realEstate.hover} />}
+      <div className="relative z-10 flex flex-row items-center justify-center size-full">
         <div className="content-stretch flex items-center justify-center p-[32px] relative size-full">
           <div className="aspect-[352/292] h-full relative shrink-0" data-name="M-Whisper" data-node-id={isVariant2 ? "252:333" : "252:329"}>
             <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMWhisper} />
@@ -58,8 +89,9 @@ type PicCard2Props = {
 function PicCard2({ className, property1 = "Default" }: PicCard2Props) {
   const isVariant2 = property1 === "Variant2";
   return (
-    <div className={className || "h-[353px] relative rounded-[8px] w-[529px]"} style={isVariant2 ? { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.969 22.603 -32.668 -0.96601 344.5 82)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(206,230,249,1)' offset='0.25'/><stop stop-color='rgba(158,207,245,1)' offset='0.5'/><stop stop-color='rgba(110,184,241,1)' offset='0.75'/><stop stop-color='rgba(62,161,237,1)' offset='1'/></radialGradient></defs></svg>\")" } : { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,229,250,1)' offset='0.5'/><stop stop-color='rgba(150,205,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-node-id={isVariant2 ? "252:297" : "252:295"}>
-      <div className="flex flex-row items-center justify-center size-full">
+    <div className={`${className || "h-[353px] relative rounded-[8px] w-[529px]"} overflow-hidden`} style={{ backgroundImage: isVariant2 ? picCardGradients.investmentTool.hover : picCardGradients.investmentTool.default }} data-node-id={isVariant2 ? "252:297" : "252:295"}>
+      {!isVariant2 && <CardGradientHoverOverlay backgroundImage={picCardGradients.investmentTool.hover} />}
+      <div className="relative z-10 flex flex-row items-center justify-center size-full">
         <div className="content-stretch flex items-center justify-center p-[32px] relative size-full">
           <div className="aspect-[265/184] h-full relative shrink-0" data-name="image 79" data-node-id={isVariant2 ? "252:325" : "252:321"}>
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -80,8 +112,9 @@ type PicCard3Props = {
 function PicCard3({ className, property1 = "Default" }: PicCard3Props) {
   const isVariant2 = property1 === "Variant2";
   return (
-    <div className={className || "h-[353px] relative rounded-[8px] w-[529px]"} style={isVariant2 ? { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(4.9192 22.103 -28.448 -7.6405 405 87)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(216,225,249,1)' offset='0.25'/><stop stop-color='rgba(178,196,244,1)' offset='0.5'/><stop stop-color='rgba(140,168,239,1)' offset='0.75'/><stop stop-color='rgba(102,139,234,1)' offset='1'/></radialGradient></defs></svg>\")" } : { backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,215,250,1)' offset='0.5'/><stop stop-color='rgba(150,177,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-node-id={isVariant2 ? "248:2232" : "248:2230"}>
-      <div className="flex flex-row items-center justify-center size-full">
+    <div className={`${className || "h-[353px] relative rounded-[8px] w-[529px]"} overflow-hidden`} style={{ backgroundImage: isVariant2 ? picCardGradients.dataCatalog.hover : picCardGradients.dataCatalog.default }} data-node-id={isVariant2 ? "248:2232" : "248:2230"}>
+      {!isVariant2 && <CardGradientHoverOverlay backgroundImage={picCardGradients.dataCatalog.hover} />}
+      <div className="relative z-10 flex flex-row items-center justify-center size-full">
         <div className="content-stretch flex items-center justify-center p-[32px] relative size-full">
           <div className="aspect-[734/695] h-full relative shrink-0" data-name="Mac monitor angle (2) 2" data-node-id={isVariant2 ? "248:2233" : "248:2221"}>
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -197,10 +230,11 @@ function Frame19390Mobile() {
 
 function Frame19418Mobile() {
   return (
-    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2167">
+    <a data-case-card="true" className="group transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2167">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
-        <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,215,250,1)' offset='0.5'/><stop stop-color='rgba(150,177,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 1" data-node-id="248:2240">
-          <div className="flex flex-row items-center justify-center size-full">
+        <div className="h-[200px] overflow-hidden relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,215,250,1)' offset='0.5'/><stop stop-color='rgba(150,177,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 1" data-node-id="248:2240">
+          <CardGradientHoverOverlay backgroundImage={picCardGradients.dataCatalog.hover} />
+          <div className="relative z-10 flex flex-row items-center justify-center size-full">
             <div className="content-stretch flex items-center justify-center px-[32px] py-[24px] relative size-full">
               <div className="aspect-[734/695] h-full relative shrink-0" data-name="Mac monitor angle (2) 2" data-node-id="I248:2240;248:2221">
                 <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -245,10 +279,11 @@ function Frame19390Mobile1() {
 
 function Frame19423Mobile() {
   return (
-    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:401">
+    <a data-case-card="true" className="group transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:401">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
-        <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,229,250,1)' offset='0.5'/><stop stop-color='rgba(150,205,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 2" data-node-id="252:447">
-          <div className="flex flex-row items-center justify-center size-full">
+        <div className="h-[200px] overflow-hidden relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,229,250,1)' offset='0.5'/><stop stop-color='rgba(150,205,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 2" data-node-id="252:447">
+          <CardGradientHoverOverlay backgroundImage={picCardGradients.investmentTool.hover} />
+          <div className="relative z-10 flex flex-row items-center justify-center size-full">
             <div className="content-stretch flex items-center justify-center px-[32px] py-[24px] relative size-full">
               <div className="aspect-[265/184] h-full relative shrink-0" data-name="image 79" data-node-id="I252:447;252:321">
                 <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -293,10 +328,11 @@ function Frame19390Mobile2() {
 
 function Frame19425Mobile() {
   return (
-    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:550">
+    <a data-case-card="true" className="group transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:550">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
-        <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(219,202,250,1)' offset='0.5'/><stop stop-color='rgba(184,150,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 3" data-node-id="252:596">
-          <div className="flex flex-row items-center justify-center size-full">
+        <div className="h-[200px] overflow-hidden relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(219,202,250,1)' offset='0.5'/><stop stop-color='rgba(184,150,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 3" data-node-id="252:596">
+          <CardGradientHoverOverlay backgroundImage={picCardGradients.realEstate.hover} />
+          <div className="relative z-10 flex flex-row items-center justify-center size-full">
             <div className="content-stretch flex items-center justify-center px-[32px] py-[24px] relative size-full">
               <div className="aspect-[352/292] h-full relative shrink-0" data-name="M-Whisper" data-node-id="I252:596;252:329">
                 <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMWhisper} />
@@ -339,10 +375,11 @@ function Frame19390Mobile3() {
 
 function Frame19424Mobile() {
   return (
-    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:493">
+    <a data-case-card="true" className="group transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:493">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
-        <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(210,220,237,1)' offset='0.25'/><stop stop-color='rgba(167,186,221,1)' offset='0.5'/><stop stop-color='rgba(124,152,204,1)' offset='0.75'/><stop stop-color='rgba(81,118,188,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 4" data-node-id="252:634">
-          <div className="flex flex-row items-center justify-center size-full">
+        <div className="h-[200px] overflow-hidden relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(210,220,237,1)' offset='0.25'/><stop stop-color='rgba(167,186,221,1)' offset='0.5'/><stop stop-color='rgba(124,152,204,1)' offset='0.75'/><stop stop-color='rgba(81,118,188,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 4" data-node-id="252:634">
+          <CardGradientHoverOverlay backgroundImage={picCardGradients.designSystem.hover} />
+          <div className="relative z-10 flex flex-row items-center justify-center size-full">
             <div className="content-stretch flex items-center justify-center px-[32px] py-[24px] relative size-full">
               <div className="aspect-[342/225] h-full relative shrink-0" data-name="M-Design System" data-node-id="I252:634;253:1091">
                 <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -544,7 +581,7 @@ function Frame19390Tablet() {
 
 function Frame19418Tablet() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2149">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2149">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard3 className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet />
@@ -582,7 +619,7 @@ function Frame19390Tablet1() {
 
 function Frame19423Tablet() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:393">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:393">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard2 className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet1 />
@@ -620,7 +657,7 @@ function Frame19390Tablet2() {
 
 function Frame19425Tablet1() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:542">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:542">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard1 className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet2 />
@@ -658,7 +695,7 @@ function Frame19390Tablet3() {
 
 function Frame19424Tablet1() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:485">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:485">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet3 />
@@ -881,7 +918,7 @@ function Frame19390Desktop() {
 
 function Frame19418Desktop() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2158">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2158">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop />
         <PicCard3 className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
@@ -919,7 +956,7 @@ function Frame19390Desktop1() {
 
 function Frame19423Desktop() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:385">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:385">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop1 />
         <PicCard2 className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
@@ -957,7 +994,7 @@ function Frame19390Desktop2() {
 
 function Frame19425Desktop1() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:534">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:534">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop2 />
         <PicCard1 className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
@@ -995,7 +1032,7 @@ function Frame19390Desktop3() {
 
 function Frame19424Desktop1() {
   return (
-    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:477">
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:477">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop3 />
         <PicCard className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
