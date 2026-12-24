@@ -84,16 +84,36 @@ export function scrollToNode(id: string) {
 }
 
 const words = ['Charts', 'Tables', 'Diagrams', 'Forms', 'Dashboards', 'Legacy Tools']
+function CheckBadge() {
+  return <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="size-[18px] shrink-0 overflow-visible"><circle cx="12" cy="12" r="10.5" fill="#242424" /><path d="M7.4 12.2L10.5 15.3L16.6 8.8" stroke="white" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+}
 export function Charts() {
-  const [index, setIndex] = useState(0)
+  const [state, setState] = useState<{ index: number; exiting: boolean; tick: number }>({ index: 0, exiting: false, tick: 0 })
   const reduced = useReducedMotion()
   useEffect(() => {
     if (reduced) return
-    const timer = window.setInterval(() => setIndex(i => (i + 1) % words.length), 2500)
-    return () => window.clearInterval(timer)
+    let swapTimer = 0
+    const timer = window.setInterval(() => {
+      setState(s => ({ ...s, exiting: true }))
+      window.clearTimeout(swapTimer)
+      swapTimer = window.setTimeout(() => {
+        setState(s => ({ index: (s.index + 1) % words.length, exiting: false, tick: s.tick + 1 }))
+      }, 450)
+    }, 2800)
+    return () => {
+      window.clearInterval(timer)
+      window.clearTimeout(swapTimer)
+    }
   }, [reduced])
-  return <span className="font-montserrat inline-flex items-center gap-2 text-[18px] leading-[1.5] font-bold whitespace-nowrap">
-    <span key={index} className="inline-flex items-center gap-2 motion-safe:animate-word">{words[index]} <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="size-[18px] shrink-0 overflow-visible"><circle cx="12" cy="12" r="10.5" fill="#242424" /><path d="M7.4 12.2L10.5 15.3L16.6 8.8" stroke="white" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+  return <span className="font-montserrat inline-flex items-center text-[18px] leading-[1.5] font-bold whitespace-nowrap">
+    <span
+      key={reduced ? 'static' : `${state.exiting ? 'out' : 'in'}-${state.tick}`}
+      className={`inline-flex items-center gap-2 will-change-[transform,opacity] ${
+        reduced ? '' : state.exiting ? 'motion-safe:animate-word-out' : 'motion-safe:animate-word'
+      }`}
+    >
+      {words[state.index]} <CheckBadge />
+    </span>
   </span>
 }
 

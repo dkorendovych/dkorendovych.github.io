@@ -24,16 +24,21 @@
   --font-montserrat: 'Montserrat:Bold', sans-serif;
   --font-inter: 'Inter:Bold', 'Noto Sans:Bold', sans-serif;
   --animate-circuit: circuit 800ms ease-out both;
-  --animate-word: word 500ms ease-out both;
+  --animate-word: word-in 550ms ease-in-out both;
+  --animate-word-out: word-out 450ms ease-in-out both;
 
   @keyframes circuit {
     0% { opacity: 0; }
     45% { opacity: .9; }
     100% { opacity: 0; }
   }
-  @keyframes word {
-    from { opacity: 0; transform: translateY(.5em); }
+  @keyframes word-in {
+    from { opacity: 0; transform: translateY(28%); }
     to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes word-out {
+    from { opacity: 1; transform: translateY(0); }
+    to { opacity: 0; transform: translateY(-28%); }
   }
 }
 
