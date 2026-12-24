@@ -1,5 +1,5 @@
 // Adapted from the Figma Sites archive (239:146).
-import { Charts, Circuit, scrollToNode } from './interactions';
+import { CardCursor, Charts, Circuit, scrollToNode } from './interactions';
 import { useActiveBreakpoint } from "./breakpoint";
 const imgMDesignSystem = "/assets/6513780ba5e0b61add9ee5e30544f876387f1311.png";
 const imgMWhisper = "/assets/072d487a3a4c14c0199909a025ddaed6cd3fc7f4.png";
@@ -197,7 +197,7 @@ function Frame19390Mobile() {
 
 function Frame19418Mobile() {
   return (
-    <a className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-1" target="_self" data-node-id="248:2167">
+    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2167">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,215,250,1)' offset='0.5'/><stop stop-color='rgba(150,177,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 1" data-node-id="248:2240">
           <div className="flex flex-row items-center justify-center size-full">
@@ -245,7 +245,7 @@ function Frame19390Mobile1() {
 
 function Frame19423Mobile() {
   return (
-    <a className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-2" target="_self" data-node-id="252:401">
+    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:401">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,229,250,1)' offset='0.5'/><stop stop-color='rgba(150,205,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 2" data-node-id="252:447">
           <div className="flex flex-row items-center justify-center size-full">
@@ -293,7 +293,7 @@ function Frame19390Mobile2() {
 
 function Frame19425Mobile() {
   return (
-    <a className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-3" target="_self" data-node-id="252:550">
+    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:550">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(219,202,250,1)' offset='0.5'/><stop stop-color='rgba(184,150,246,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 3" data-node-id="252:596">
           <div className="flex flex-row items-center justify-center size-full">
@@ -339,7 +339,7 @@ function Frame19390Mobile3() {
 
 function Frame19424Mobile() {
   return (
-    <a className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-4" target="_self" data-node-id="252:493">
+    <a data-case-card="true" className="transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:493">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <div className="h-[200px] relative rounded-[8px] shrink-0 w-full bg-size-[100%_100%]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 311 200' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.471 11.924 -20.572 4.4541 162.31 55.286)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(210,220,237,1)' offset='0.25'/><stop stop-color='rgba(167,186,221,1)' offset='0.5'/><stop stop-color='rgba(124,152,204,1)' offset='0.75'/><stop stop-color='rgba(81,118,188,1)' offset='1'/></radialGradient></defs></svg>\")" }} data-name="Pic card 4" data-node-id="252:634">
           <div className="flex flex-row items-center justify-center size-full">
@@ -544,7 +544,7 @@ function Frame19390Tablet() {
 
 function Frame19418Tablet() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-1" target="_self" data-node-id="248:2149">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2149">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard3 className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet />
@@ -582,7 +582,7 @@ function Frame19390Tablet1() {
 
 function Frame19423Tablet() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-2" target="_self" data-node-id="252:393">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:393">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard2 className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet1 />
@@ -620,7 +620,7 @@ function Frame19390Tablet2() {
 
 function Frame19425Tablet1() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-3" target="_self" data-node-id="252:542">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:542">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard1 className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet2 />
@@ -658,7 +658,7 @@ function Frame19390Tablet3() {
 
 function Frame19424Tablet1() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-4" target="_self" data-node-id="252:485">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:485">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
         <PicCard className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
         <Frame19390Tablet3 />
@@ -881,7 +881,7 @@ function Frame19390Desktop() {
 
 function Frame19418Desktop() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-1" target="_self" data-node-id="248:2158">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-1" target="_self" data-node-id="248:2158">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop />
         <PicCard3 className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
@@ -919,7 +919,7 @@ function Frame19390Desktop1() {
 
 function Frame19423Desktop() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-2" target="_self" data-node-id="252:385">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-2" target="_self" data-node-id="252:385">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop1 />
         <PicCard2 className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
@@ -957,7 +957,7 @@ function Frame19390Desktop2() {
 
 function Frame19425Desktop1() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-3" target="_self" data-node-id="252:534">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-3" target="_self" data-node-id="252:534">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop2 />
         <PicCard1 className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
@@ -995,7 +995,7 @@ function Frame19390Desktop3() {
 
 function Frame19424Desktop1() {
   return (
-    <a className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full" href="/case-4" target="_self" data-node-id="252:477">
+    <a data-case-card="true" className="bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-4" target="_self" data-node-id="252:477">
       <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
         <Frame19390Desktop3 />
         <PicCard className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
@@ -1065,13 +1065,12 @@ function DesktopDesktop() {
 
 function Desktop() {
   const { width } = useActiveBreakpoint();
-  if (width < 800) {
-    return <MobileMobile />;
-  }
-  if (width < 1280) {
-    return <TabletTablet />;
-  }
-  return <DesktopDesktop />;
+  return (
+    <>
+      {width < 800 ? <MobileMobile /> : width < 1280 ? <TabletTablet /> : <DesktopDesktop />}
+      <CardCursor />
+    </>
+  );
 }
 
 export default Desktop;

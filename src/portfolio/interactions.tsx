@@ -175,3 +175,92 @@ export function Carousel() {
     </div>
   </section>
 }
+
+export function CardCursor() {
+  const ref = useRef<HTMLDivElement>(null)
+  const [visible, setVisible] = useState(false)
+
+  useEffect(() => {
+    const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)')
+    if (!finePointer.matches) return
+
+    let lastX = -1000
+    let lastY = -1000
+
+    const updatePosition = (x: number, y: number) => {
+      lastX = x
+      lastY = y
+      if (ref.current) {
+        ref.current.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`
+      }
+    }
+
+    const syncVisibility = (target: EventTarget | null) => {
+      const el = target instanceof Element ? target : null
+      setVisible(Boolean(el?.closest('[data-case-card="true"]')))
+    }
+
+    const onPointerMove = (e: PointerEvent) => {
+      if (e.pointerType !== 'mouse' && e.pointerType !== 'pen') {
+        setVisible(false)
+        return
+      }
+      updatePosition(e.clientX, e.clientY)
+      syncVisibility(e.target)
+    }
+
+    const onPointerLeave = () => {
+      setVisible(false)
+    }
+
+    const onScroll = () => {
+      if (lastX < 0 || lastY < 0) return
+      syncVisibility(document.elementFromPoint(lastX, lastY))
+    }
+
+    document.addEventListener('pointermove', onPointerMove, { passive: true })
+    document.addEventListener('pointerleave', onPointerLeave)
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('blur', onPointerLeave)
+
+    return () => {
+      document.removeEventListener('pointermove', onPointerMove)
+      document.removeEventListener('pointerleave', onPointerLeave)
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('blur', onPointerLeave)
+    }
+  }, [])
+
+  return (
+    <div
+      ref={ref}
+      aria-hidden="true"
+      className="pointer-events-none fixed top-0 left-0 z-50 will-change-transform"
+      style={{ transform: 'translate3d(-1000px, -1000px, 0) translate(-50%, -50%)' }}
+    >
+      <div
+        className={`inline-flex items-center gap-[10px] rounded-full bg-[#1f1f1f] px-[22px] py-[11px] font-['Montserrat:Medium',sans-serif] text-[15px] leading-none font-medium tracking-[0.01em] text-white shadow-[0_4px_16px_rgba(0,0,0,0.22)] transition-[opacity,transform] duration-150 ease-out motion-reduce:transition-none ${
+          visible ? 'scale-100 opacity-100' : 'scale-90 opacity-0'
+        }`}
+      >
+        <span>Show</span>
+        <svg
+          width="8"
+          height="13"
+          viewBox="0 0 8 13"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          className="shrink-0"
+        >
+          <path
+            d="M1.25 1.25L6.5 6.5L1.25 11.75"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </div>
+    </div>
+  )
+}
