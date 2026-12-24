@@ -106,12 +106,12 @@ export function Circuit() {
     return () => window.clearInterval(timer)
   }, [reduced])
   if (reduced) return null
-  return <svg aria-hidden="true" className="pointer-events-none absolute inset-0 m-auto size-full max-w-[360px]" viewBox="0 0 1200 1000">
+  return <svg aria-hidden="true" className="pointer-events-none absolute inset-0 m-auto size-full max-w-[360px] overflow-visible" viewBox="0 0 1200 1000">
     {[0, 1, 2].map(i => {
       const [cx, cy] = circuitPoints[(cycle * 11 + i * 23) % circuitPoints.length]
       return <g key={`${cycle}-${i}`} className="animate-circuit" style={{ animationDelay: `${i * 300}ms` }}>
-        <circle cx={cx} cy={cy} r="15" fill="#3b82f6" opacity=".28" />
-        <circle cx={cx} cy={cy} r="7" fill="#3b82f6" />
+        <circle cx={cx} cy={cy} r="24" fill="#3a63ec" opacity=".4" />
+        <circle cx={cx} cy={cy} r="11" fill="#2563eb" />
       </g>
     })}
   </svg>
