@@ -93,7 +93,7 @@ export function Charts() {
     return () => window.clearInterval(timer)
   }, [reduced])
   return <span className="font-montserrat inline-flex items-center gap-2 text-[18px] leading-[1.5] font-bold whitespace-nowrap">
-    <span key={index} className="inline-flex items-center gap-2 motion-safe:animate-word">{words[index]} <span aria-hidden="true" className="grid size-[14px] place-items-center rounded-full bg-[#242424] text-[12px] leading-none text-white">✓</span></span>
+    <span key={index} className="inline-flex items-center gap-2 motion-safe:animate-word">{words[index]} <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="size-[18px] shrink-0 overflow-visible"><circle cx="12" cy="12" r="10.5" fill="#242424" /><path d="M7.4 12.2L10.5 15.3L16.6 8.8" stroke="white" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
   </span>
 }
 
