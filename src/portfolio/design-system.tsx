@@ -35,11 +35,11 @@ function IconWrapperMobile() {
 
 function ButtonMobile() {
   return (
-    <a className="bg-black min-h-11 flex items-center cursor-pointer fixed left-[10px] rounded-[360px] top-[10px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="211:12420">
+    <a className="bg-black flex items-center cursor-pointer fixed left-[10px] rounded-[360px] top-[10px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="211:12420">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[16px] py-[5px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperMobile />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I211:12420;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I211:12420;152:4098">
             Back
           </p>
         </div>
@@ -647,11 +647,11 @@ function IconWrapperCaseDesignSystem() {
 
 function ButtonCaseDesignSystem() {
   return (
-    <a className="bg-black min-h-11 flex items-center cursor-pointer fixed left-[20px] rounded-[360px] top-[20px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="211:12419">
+    <a className="bg-black flex items-center cursor-pointer fixed left-[20px] rounded-[360px] top-[20px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="211:12419">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[16px] py-[5px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperCaseDesignSystem />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I211:12419;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I211:12419;152:4098">
             Back
           </p>
         </div>

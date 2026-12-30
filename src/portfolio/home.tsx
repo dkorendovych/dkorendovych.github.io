@@ -1,6 +1,7 @@
 // Adapted from the Figma Sites archive (239:146).
 import { CardCursor, Charts, Circuit, scrollToNode } from './interactions';
 import { useActiveBreakpoint } from "./breakpoint";
+import imgCrmConsolidation from '../assets/images/crm_consolidation_mockup.png';
 const imgMDesignSystem = "/assets/6513780ba5e0b61add9ee5e30544f876387f1311.png";
 const imgMWhisper = "/assets/072d487a3a4c14c0199909a025ddaed6cd3fc7f4.png";
 const imgImage79 = "/assets/7ad2fe52ed6f2584db18e8f755dc3353d7cd95f7.png";
@@ -25,6 +26,10 @@ const picCardGradients = {
     default: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(202,215,250,1)' offset='0.5'/><stop stop-color='rgba(150,177,246,1)' offset='1'/></radialGradient></defs></svg>\")",
     hover: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(4.9192 22.103 -28.448 -7.6405 405 87)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(216,225,249,1)' offset='0.25'/><stop stop-color='rgba(178,196,244,1)' offset='0.5'/><stop stop-color='rgba(140,168,239,1)' offset='0.75'/><stop stop-color='rgba(102,139,234,1)' offset='1'/></radialGradient></defs></svg>\")",
   },
+  crmConsolidation: {
+    default: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(17.811 21.045 -34.993 7.8614 276.08 97.58)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(200,236,230,1)' offset='0.5'/><stop stop-color='rgba(130,210,198,1)' offset='1'/></radialGradient></defs></svg>\")",
+    hover: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 529 353' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(10.969 22.603 -32.668 -0.96601 344.5 82)'><stop stop-color='rgba(253,253,253,1)' offset='0'/><stop stop-color='rgba(206,239,234,1)' offset='0.25'/><stop stop-color='rgba(158,224,215,1)' offset='0.5'/><stop stop-color='rgba(105,204,191,1)' offset='0.75'/><stop stop-color='rgba(56,178,164,1)' offset='1'/></radialGradient></defs></svg>\")",
+  },
 };
 
 function CardGradientHoverOverlay({ backgroundImage }: { backgroundImage: string }) {
@@ -34,6 +39,114 @@ function CardGradientHoverOverlay({ backgroundImage }: { backgroundImage: string
       className="pointer-events-none absolute inset-0 rounded-[inherit] bg-size-[100%_100%] opacity-0 saturate-[1.15] transition-opacity duration-300 ease-out group-hover:opacity-100 motion-reduce:transition-none"
       style={{ backgroundImage }}
     />
+  );
+}
+
+const crmCardCopy = {
+  title: "CRM [Work in progress]",
+  description: "Unified multiple legacy CRM platforms into a single streamlined workspace. Standardized customer records, sales pipelines, and reporting workflows to eliminate duplicate entry and improve team visibility.",
+  metric: "3 → 1",
+  metricLabel: "legacy CRM systems consolidated",
+};
+
+function PicCardCrm({ className, compact = false }: { className?: string; compact?: boolean }) {
+  return (
+    <div
+      className={`${className || "h-[353px] relative rounded-[8px] w-[529px]"} overflow-hidden bg-size-[100%_100%]`}
+      style={{ backgroundImage: picCardGradients.crmConsolidation.default }}
+    >
+      <CardGradientHoverOverlay backgroundImage={picCardGradients.crmConsolidation.hover} />
+      <div className="relative z-10 flex flex-row items-center justify-center size-full">
+        <div className={`content-stretch flex items-center justify-center relative size-full ${compact ? "px-[32px] py-[24px]" : "p-[32px]"}`}>
+          <div className="aspect-[921/755] h-full relative shrink-0">
+            <img
+              alt="CRM Consolidation dashboard preview"
+              className="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
+              referrerPolicy="no-referrer"
+              src={imgCrmConsolidation}
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function CrmCardMobile() {
+  return (
+    <a data-case-card="true" className="group transition-shadow hover:shadow-md bg-white drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-5" target="_self">
+      <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
+        <PicCardCrm className="h-[200px] relative rounded-[8px] shrink-0 w-full" compact />
+        <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start relative shrink-0 text-[#242424] text-left w-full">
+          <h2 className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[24px] w-full">
+            {crmCardCopy.title}
+          </h2>
+          <p className="font-['Montserrat:Regular',sans-serif] font-normal leading-[1.5] min-w-full relative shrink-0 text-[16px] w-[min-content]">
+            {crmCardCopy.description}
+          </p>
+          <div className="content-stretch flex flex-col items-start justify-end pt-[24px] relative shrink-0 w-full">
+            <p className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[24px] whitespace-nowrap">
+              {crmCardCopy.metric}
+            </p>
+            <p className="font-['Montserrat:Regular',sans-serif] font-normal leading-[1.5] min-w-full relative shrink-0 text-[16px] w-[min-content]">
+              {crmCardCopy.metricLabel}
+            </p>
+          </div>
+        </div>
+      </div>
+    </a>
+  );
+}
+
+function CrmCardTablet() {
+  return (
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-5" target="_self">
+      <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
+        <PicCardCrm className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
+        <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start pr-[40px] relative shrink-0 text-[#242424] text-left w-[615px]">
+          <h2 className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[36px] w-full">
+            {crmCardCopy.title}
+          </h2>
+          <p className="font-['Montserrat:Regular',sans-serif] font-normal leading-[1.5] relative shrink-0 text-[18px] w-full">
+            {crmCardCopy.description}
+          </p>
+          <div className="content-stretch flex gap-[10px] items-end pt-[24px] relative shrink-0 w-full">
+            <p className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[36px] whitespace-nowrap">
+              {crmCardCopy.metric}
+            </p>
+            <p className="flex-[1_0_0] font-['Montserrat:Regular',sans-serif] font-normal leading-[1.5] min-w-px relative text-[18px]">
+              {crmCardCopy.metricLabel}
+            </p>
+          </div>
+        </div>
+      </div>
+    </a>
+  );
+}
+
+function CrmCardDesktop() {
+  return (
+    <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-5" target="_self">
+      <div className="content-stretch flex gap-[24px] items-start p-[24px] relative size-full">
+        <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start pr-[40px] relative self-stretch shrink-0 text-[#242424] text-left w-[615px]">
+          <h2 className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[36px] w-full">
+            {crmCardCopy.title}
+          </h2>
+          <p className="font-['Montserrat:Regular',sans-serif] font-normal leading-[1.5] relative shrink-0 text-[18px] w-full">
+            {crmCardCopy.description}
+          </p>
+          <div className="content-stretch flex flex-[1_0_0] gap-[10px] items-end min-h-px relative w-full">
+            <p className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[36px] whitespace-nowrap">
+              {crmCardCopy.metric}
+            </p>
+            <p className="flex-[1_0_0] font-['Montserrat:Regular',sans-serif] font-normal leading-[1.5] min-w-px relative text-[18px]">
+              {crmCardCopy.metricLabel}
+            </p>
+          </div>
+        </div>
+        <PicCardCrm className="flex-[1_0_0] h-[353px] min-w-px relative rounded-[8px]" />
+      </div>
+    </a>
   );
 }
 
@@ -402,6 +515,7 @@ function AllCardsMobile() {
       <Frame19423Mobile />
       <Frame19425Mobile />
       <Frame19424Mobile />
+      <CrmCardMobile />
     </div>
   );
 }
@@ -737,6 +851,7 @@ function AllCardsTablet() {
       <Frame19423Tablet />
       <Frame19425Tablet1 />
       <Frame19424Tablet1 />
+      <CrmCardTablet />
       <Frame19426Tablet1 />
     </div>
   );
@@ -1074,6 +1189,7 @@ function AllCardsDesktop() {
       <Frame19423Desktop />
       <Frame19425Desktop1 />
       <Frame19424Desktop1 />
+      <CrmCardDesktop />
       <Frame19426Desktop1 />
     </div>
   );

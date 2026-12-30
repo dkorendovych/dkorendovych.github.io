@@ -41,11 +41,11 @@ function IconWrapperMobile() {
 
 function ButtonMobile() {
   return (
-    <a className="bg-black min-h-11 flex items-center cursor-pointer fixed left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="152:4122">
+    <a className="bg-black flex items-center cursor-pointer fixed left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="152:4122">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[15px] py-[4px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperMobile />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I152:4122;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I152:4122;152:4098">
             Back
           </p>
         </div>
@@ -112,7 +112,7 @@ function TextMobile() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="81:93">
         <p className="leading-[1.45]">A data catalog is the vital source of truth.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="81:94">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="81:94">
         <p className="leading-[1.45] mb-0">A data catalog brings all of an organization’s data assets together in one place. For companies like UnitedHealthcare, serving millions of users, having this kind of tool isn’t optional—it’s essential.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">Because the healthcare industry handles highly sensitive data, strong governance was a key focus of our catalog.</p>
@@ -146,7 +146,7 @@ function TextMobile1() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center relative shrink-0 text-[#000000bf] text-[18px] w-full" data-node-id="224:208">
         <p className="leading-[1.45]">Complex team structure</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="224:209">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="224:209">
         <p className="leading-[1.45] mb-0">As a senior UX designer, I handled all design needs in close partnership with four teams, each responsible for different parts of the catalog.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">This required frequent parallel work across multiple features owned by different product owners.</p>
@@ -250,7 +250,7 @@ function TextMobile2() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="25:1741">
         <p className="leading-[1.45]">A solid design system is 50% of success.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="25:1742">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="25:1742">
         <p className="leading-[1.45] mb-0">{`Initially, I was expected to use our in-house corporate design system (A). But the catalog was already built on a platform using a different design system (B). I realized that using system A would require developers to spend extra time adjusting components and could create inconsistencies, since the catalog is large and changes are made gradually in specific sections. `}</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45] mb-0">{`I recognized this as a significant issue, so I convinced our Director of Design to make an exception and allow me to use design system B. Of course, I customized it to align with our company’s branding. `}</p>
@@ -293,7 +293,7 @@ function TextMobile3() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="53:220">
         <p className="leading-[1.45]">Users prefer experiences that feel familiar.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="53:221">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="53:221">
         <p className="leading-[1.45] mb-0 whitespace-pre-wrap">To make the experience intuitive, we introduced two concepts users could easily relate to:</p>
         <p className="leading-[1.45] mb-0 whitespace-pre-wrap">​</p>
         <ul className="leading-[1.45] list-disc mb-0">
@@ -348,10 +348,10 @@ function TextMobile4() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="25:1523">
         <p className="leading-[1.45]">Data-heavy forms need more space.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="25:1524">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="25:1524">
         <p className="leading-[1.45]">Handling multiple forms was a major part of this project. To streamline design and development, I crafted a scalable form template that accommodated our complex use cases.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="25:1525">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="25:1525">
         <ul className="leading-[1.45] list-disc">
           <li className="mb-[8px] ms-[21px]">
             <span className="[word-break:break-word] font-['Inter:Bold',sans-serif] font-bold not-italic">Step navigation in left panel</span>
@@ -450,7 +450,7 @@ function TextMobile5() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="72:344">
         <p className="leading-[1.45]">Governance keeps data trustworthy and compliant.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="72:345">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="72:345">
         <p className="leading-[1.45] mb-0">
           Dealing with sensitive data requires a strong governance process. We introduced several approval workflows to validate data before it enters the catalog and to manage access permissions for different user roles.
           <br aria-hidden />
@@ -519,7 +519,7 @@ function TextMobile6() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="72:492">
         <p className="leading-[1.45]">LLMs are everywhere.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="25:1778">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="25:1778">
         <p className="leading-[1.45] mb-0">A conversational assistant that helps users find specific data and explains workflows. Users can also open the chat from a selected data product to ask product-specific questions.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">After exploring different options, I recommended using a drawer because it allows users to open the chat on any catalog page without losing context.</p>
@@ -608,7 +608,7 @@ function TextMobile7() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] not-italic relative shrink-0 text-[#000000bf] text-[18px] w-full" data-node-id="28:2113">
         <p className="leading-[1.45]">Give me suggestions and I will review.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="28:2114">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="28:2114">
         <p className="leading-[1.45] mb-0">This feature helps data owners improve dataset quality by suggesting field values and relevant tags.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">We also created a review workflow where users can quickly review all suggestions and accept or reject them in bulk.</p>
@@ -678,7 +678,7 @@ function Frame19412Mobile() {
 function TextMobile8() {
   return (
     <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-name="Text" data-node-id="115:186">
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Italic',sans-serif] font-normal italic justify-center leading-[0] relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-full" data-node-id="115:189">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Italic',sans-serif] font-normal italic justify-center leading-[0] relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-full" data-node-id="115:189">
         <p className="leading-[1.45]">I built this prototype in Figma Make to test a feature that lets users review AI-generated table field values.</p>
       </div>
     </div>
@@ -714,7 +714,7 @@ function TextMobile9() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="92:34">
         <p className="leading-[1.45]">Looks like I can approve this one!</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="92:35">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="92:35">
         <p className="leading-[1.45] whitespace-pre-wrap">
           AI suggests a decision and points users to the exact areas that deserve attention.
           <br aria-hidden />
@@ -758,7 +758,7 @@ function TextMobile10() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="65:55">
         <p className="leading-[1.45]">{`I love diagramss. `}</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="65:56">
+      <div className="flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="65:56">
         <p className="leading-[1.45] mb-0">{`While solution architects define scenarios and edge cases, I often created diagrams to visualize these complexities. `}</p>
         <p className="leading-[1.45] mb-0">{`This approach helps teams quickly grasp relationships and dependencies without digging through lengthy documentation. `}</p>
         <p className="leading-[1.45]">​</p>
@@ -835,7 +835,7 @@ function TextMobile11() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="85:96">
         <p className="leading-[1.45]">We needed answers, not assumptions.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="85:97">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="85:97">
         <p className="font-['Inter:Bold','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-bold leading-[1.45] mb-0">Interviews</p>
         <p className="leading-[1.45] mb-0">{`Interviews are one of my favorite research methods. I often organized or joined sessions with internal users to understand their goals early on or to get feedback on initial Figma concepts. `}</p>
         <p className="leading-[1.45] mb-0">{` `}</p>
@@ -939,7 +939,7 @@ function TextTablet() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:7990">
         <p className="leading-[1.45]">A data catalog is the vital source of truth.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:7991">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:7991">
         <p className="leading-[1.45] mb-0">A data catalog brings all of an organization’s data assets together in one place. For companies like UnitedHealthcare, serving millions of users, having this kind of tool isn’t optional—it’s essential.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">Because the healthcare industry handles highly sensitive data, strong governance was a key focus of our catalog.</p>
@@ -973,7 +973,7 @@ function TextTablet1() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center relative shrink-0 text-[#000000bf] text-[18px] w-full" data-node-id="224:202">
         <p className="leading-[1.45]">Complex team structure</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="224:203">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="224:203">
         <p className="leading-[1.45] mb-0">As a senior UX designer, I handled all design needs in close partnership with four teams, each responsible for different parts of the catalog.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">This required frequent parallel work across multiple features owned by different product owners.</p>
@@ -1077,7 +1077,7 @@ function TextTablet2() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8000">
         <p className="leading-[1.45]">A solid design system is 50% of success.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8001">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8001">
         <p className="leading-[1.45] mb-0">{`Initially, I was expected to use our in-house corporate design system (A). But the catalog was already built on a platform using a different design system (B). I realized that using system A would require developers to spend extra time adjusting components and could create inconsistencies, since the catalog is large and changes are made gradually in specific sections. `}</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45] mb-0">{`I recognized this as a significant issue, so I convinced our Director of Design to make an exception and allow me to use design system B. Of course, I customized it to align with our company’s branding. `}</p>
@@ -1120,7 +1120,7 @@ function TextTablet3() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8009">
         <p className="leading-[1.45]">Users prefer experiences that feel familiar.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8010">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8010">
         <p className="leading-[1.45] mb-0 whitespace-pre-wrap">To make the experience intuitive, we introduced two concepts users could easily relate to:</p>
         <p className="leading-[1.45] mb-0 whitespace-pre-wrap">​</p>
         <ul className="leading-[1.45] list-disc mb-0">
@@ -1175,10 +1175,10 @@ function TextTablet4() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8018">
         <p className="leading-[1.45]">Data-heavy forms need more space.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8019">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8019">
         <p className="leading-[1.45]">Handling multiple forms was a major part of this project. To streamline design and development, I crafted a scalable form template that accommodated our complex use cases.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8020">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8020">
         <ul className="leading-[1.45] list-disc">
           <li className="mb-[8px] ms-[21px]">
             <span className="[word-break:break-word] font-['Inter:Bold',sans-serif] font-bold not-italic">Step navigation in left panel</span>
@@ -1277,7 +1277,7 @@ function TextTablet5() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8029">
         <p className="leading-[1.45]">Governance keeps data trustworthy and compliant.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8030">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8030">
         <p className="leading-[1.45] mb-0">
           Dealing with sensitive data requires a strong governance process. We introduced several approval workflows to validate data before it enters the catalog and to manage access permissions for different user roles.
           <br aria-hidden />
@@ -1346,7 +1346,7 @@ function TextTablet6() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8040">
         <p className="leading-[1.45]">LLMs are everywhere.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8041">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8041">
         <p className="leading-[1.45] mb-0">A conversational assistant that helps users find specific data and explains workflows. Users can also open the chat from a selected data product to ask product-specific questions.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">After exploring different options, I recommended using a drawer because it allows users to open the chat on any catalog page without losing context.</p>
@@ -1431,7 +1431,7 @@ function TextTablet7() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] not-italic relative shrink-0 text-[#000000bf] text-[18px] w-full" data-node-id="174:8050">
         <p className="leading-[1.45]">Give me suggestions and I will review.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="174:8051">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="174:8051">
         <p className="leading-[1.45] mb-0">This feature helps data owners improve dataset quality by suggesting field values and relevant tags.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">We also created a review workflow where users can quickly review all suggestions and accept or reject them in bulk.</p>
@@ -1501,7 +1501,7 @@ function Frame19412Tablet() {
 function TextTablet8() {
   return (
     <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-name="Text" data-node-id="174:8058">
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Italic',sans-serif] font-normal italic justify-center leading-[0] relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-full" data-node-id="174:8059">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Italic',sans-serif] font-normal italic justify-center leading-[0] relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-full" data-node-id="174:8059">
         <p className="leading-[1.45]">I built this prototype in Figma Make to test a feature that lets users review AI-generated table field values.</p>
       </div>
     </div>
@@ -1537,7 +1537,7 @@ function TextTablet9() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8066">
         <p className="leading-[1.45]">Looks like I can approve this one!</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8067">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content]" data-node-id="174:8067">
         <p className="leading-[1.45] whitespace-pre-wrap">
           AI suggests a decision and points users to the exact areas that deserve attention.
           <br aria-hidden />
@@ -1581,7 +1581,7 @@ function TextTablet10() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8075">
         <p className="leading-[1.45]">{`I love diagramss. `}</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8076">
+      <div className="flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8076">
         <p className="leading-[1.45] mb-0">{`While solution architects define scenarios and edge cases, I often created diagrams to visualize these complexities. `}</p>
         <p className="leading-[1.45] mb-0">{`This approach helps teams quickly grasp relationships and dependencies without digging through lengthy documentation. `}</p>
         <p className="leading-[1.45]">​</p>
@@ -1658,7 +1658,7 @@ function TextTablet11() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="174:8085">
         <p className="leading-[1.45]">We needed answers, not assumptions.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8086">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="174:8086">
         <p className="font-['Inter:Bold','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-bold leading-[1.45] mb-0">Interviews</p>
         <p className="leading-[1.45] mb-0">{`Interviews are one of my favorite research methods. I often organized or joined sessions with internal users to understand their goals early on or to get feedback on initial Figma concepts. `}</p>
         <p className="leading-[1.45] mb-0">{` `}</p>
@@ -1727,11 +1727,11 @@ function IconWrapperTablet() {
 
 function ButtonTablet() {
   return (
-    <a className="absolute bg-black cursor-pointer left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px]" href="/" target="_self" data-name="Button" data-node-id="174:8088">
+    <a className="absolute bg-black flex items-center cursor-pointer left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px]" href="/" target="_self" data-name="Button" data-node-id="174:8088">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[32px] py-[4px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperTablet />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I174:8088;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I174:8088;152:4098">
             Back
           </p>
         </div>
@@ -1786,11 +1786,11 @@ function IconWrapperDesktop() {
 
 function ButtonDesktop() {
   return (
-    <a className="bg-black min-h-11 flex items-center cursor-pointer fixed left-[20px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[20px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="152:4113">
+    <a className="bg-black flex items-center cursor-pointer fixed left-[20px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[20px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="152:4113">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[15px] py-[4px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperDesktop />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I152:4113;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I152:4113;152:4098">
             Back
           </p>
         </div>
@@ -1851,7 +1851,7 @@ function TextDesktop() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="81:84">
         <p className="leading-[1.45]">A data catalog is the vital source of truth.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="81:85">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="81:85">
         <p className="leading-[1.45] mb-0">A data catalog brings all of an organization’s data assets together in one place. For companies like UnitedHealthcare, serving millions of users, having this kind of tool isn’t optional—it’s essential.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45] mb-0">Because the healthcare industry handles highly sensitive data, strong governance was a key focus of our catalog.</p>
@@ -1888,7 +1888,7 @@ function TextDesktop1() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center relative shrink-0 text-[#000000bf] text-[18px] w-full" data-node-id="224:196">
         <p className="leading-[1.45]">Complex team structure</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="224:197">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-full whitespace-pre-wrap" data-node-id="224:197">
         <p className="leading-[1.45] mb-0">As a senior UX designer, I handled all design needs in close partnership with four teams, each responsible for different parts of the catalog.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">This required frequent parallel work across multiple features owned by different product owners.</p>
@@ -2000,7 +2000,7 @@ function TextDesktop2() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="25:1724">
         <p className="leading-[1.45]">A solid design system is 50% of success.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="25:1725">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="25:1725">
         <p className="leading-[1.45] mb-0">{`Initially, I was expected to use our in-house corporate design system (A). But the catalog was already built on a platform using a different design system (B). I realized that using system A would require developers to spend extra time adjusting components and could create inconsistencies, since the catalog is large and changes are made gradually in specific sections. `}</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45] mb-0">{`I recognized this as a significant issue, so I convinced our Director of Design to make an exception and allow me to use design system B. Of course, I customized it to align with our company’s branding. `}</p>
@@ -2054,7 +2054,7 @@ function TextDesktop3() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="53:211">
         <p className="leading-[1.45]">Users prefer experiences that feel familiar.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="53:212">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="53:212">
         <p className="leading-[1.45] mb-0 whitespace-pre-wrap">To make the experience intuitive, we introduced two concepts users could easily relate to:</p>
         <p className="leading-[1.45] mb-0 whitespace-pre-wrap">​</p>
         <ul className="leading-[1.45] list-disc mb-0">
@@ -2122,10 +2122,10 @@ function TextDesktop4() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="25:1504">
         <p className="leading-[1.45]">Data-heavy forms need more space.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="25:1505">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="25:1505">
         <p className="leading-[1.45]">Handling multiple forms was a major part of this project. To streamline design and development, I crafted a scalable form template that accommodated our complex use cases.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="25:1506">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="25:1506">
         <ul className="leading-[1.45] list-disc">
           <li className="mb-[8px] ms-[21px]">
             <span className="[word-break:break-word] font-['Inter:Bold',sans-serif] font-bold not-italic">Step navigation in left panel</span>
@@ -2237,7 +2237,7 @@ function TextDesktop5() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="72:333">
         <p className="leading-[1.45]">Governance keeps data trustworthy and compliant.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="72:334">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="72:334">
         <p className="leading-[1.45] mb-0">
           Dealing with sensitive data requires a strong governance process. We introduced several approval workflows to validate data before it enters the catalog and to manage access permissions for different user roles.
           <br aria-hidden />
@@ -2309,7 +2309,7 @@ function TextDesktop6() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="72:491">
         <p className="leading-[1.45]">LLMs are everywhere.</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[414px] whitespace-pre-wrap" data-node-id="25:1768">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[414px] whitespace-pre-wrap" data-node-id="25:1768">
         <p className="leading-[1.45] mb-0">A conversational assistant that helps users find specific data and explains workflows. Users can also open the chat from a selected data product to ask product-specific questions.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">After exploring different options, I recommended using a drawer because it allows users to open the chat on any catalog page without losing context.</p>
@@ -2403,7 +2403,7 @@ function TextDesktop7() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="28:2104">
         <p className="leading-[1.45]">Give me suggestions and I will review.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="28:2105">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="28:2105">
         <p className="leading-[1.45] mb-0">This feature helps data owners improve dataset quality by suggesting field values and relevant tags.</p>
         <p className="leading-[1.45] mb-0">​</p>
         <p className="leading-[1.45]">We also created a review workflow where users can quickly review all suggestions and accept or reject them in bulk.</p>
@@ -2472,7 +2472,7 @@ function Frame19412Desktop() {
 function TextDesktop8() {
   return (
     <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-name="Text" data-node-id="115:176">
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Italic',sans-serif] font-normal italic justify-center leading-[0] relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] whitespace-nowrap" data-node-id="115:179">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Italic',sans-serif] font-normal italic justify-center leading-[0] relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] whitespace-nowrap" data-node-id="115:179">
         <p className="leading-[1.45]">I built this prototype in Figma Make to test a feature that lets users review AI-generated table field values.</p>
       </div>
     </div>
@@ -2516,7 +2516,7 @@ function TextDesktop9() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="92:25">
         <p className="leading-[1.45]">Looks like I can approve this one!</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="92:26">
+      <div className="flex flex-col font-['Inter:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[414px]" data-node-id="92:26">
         <p className="leading-[1.45] whitespace-pre-wrap">
           AI suggests a decision and points users to the exact areas that deserve attention.
           <br aria-hidden />
@@ -2577,7 +2577,7 @@ function TextDesktop10() {
       <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center min-w-full relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="65:45">
         <p className="leading-[1.45]">{`I love diagrams. `}</p>
       </div>
-      <div className="flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="65:46">
+      <div className="flex flex-col font-['Inter:Regular','Noto_Sans:Regular',sans-serif] font-normal justify-center min-w-full relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[min-content] whitespace-pre-wrap" data-node-id="65:46">
         <p className="leading-[1.45] mb-0">{`While solution architects define scenarios and edge cases, I often created diagrams to visualize these complexities. `}</p>
         <p className="leading-[1.45] mb-0">{`This approach helps teams quickly grasp relationships and dependencies without digging through lengthy documentation. `}</p>
         <p className="leading-[1.45]">​</p>
@@ -2665,7 +2665,7 @@ function TextDesktop11() {
       <div className="[word-break:break-word] flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#000000bf] text-[18px] w-[min-content]" data-node-id="85:79">
         <p className="leading-[1.45]">We needed answers, not assumptions.</p>
       </div>
-      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#00000099] text-[14px] tracking-[-0.01em] w-[414px] whitespace-pre-wrap" data-node-id="85:80">
+      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#000000bf] text-[14px] tracking-[-0.01em] w-[414px] whitespace-pre-wrap" data-node-id="85:80">
         <p className="font-['Inter:Bold','Noto_Sans:Bold','Noto_Sans:Regular',sans-serif] font-bold leading-[1.45] mb-0">Interviews</p>
         <p className="leading-[1.45] mb-0">{`Interviews are one of my favorite research methods. I often organized or joined sessions with internal users to understand their goals early on or to get feedback on initial Figma concepts. `}</p>
         <p className="leading-[1.45] mb-0">{` `}</p>

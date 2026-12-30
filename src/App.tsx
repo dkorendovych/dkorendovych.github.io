@@ -2,6 +2,7 @@ import { useRef, type ComponentType, type SyntheticEvent } from 'react'
 import Home from './portfolio/home'
 import AlternateHome from './portfolio/alternate-home'
 import DataCatalog from './portfolio/data-catalog'
+import CrmConsolidation from './portfolio/crm-consolidation'
 import InvestmentTool from './portfolio/investment-tool'
 import RealEstate from './portfolio/real-estate'
 import DesignSystem from './portfolio/design-system'
@@ -16,6 +17,7 @@ const routes: Record<string, { title: string; Page: ComponentType }> = {
   '/case-2': { title: 'Investment Tool', Page: InvestmentTool },
   '/case-3': { title: 'Real Estate Platform', Page: RealEstate },
   '/case-4': { title: 'Design System', Page: DesignSystem },
+  '/case-5': { title: 'CRM Consolidation', Page: CrmConsolidation },
   '/prototype-1': { title: 'Data Catalog Prototype', Page: CatalogPrototype },
   '/prototype-2': { title: 'Investment Tool Prototype', Page: InvestmentPrototype },
 }

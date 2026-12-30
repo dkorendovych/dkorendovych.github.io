@@ -26,11 +26,11 @@ function IconWrapperMobile() {
 
 function ButtonMobile() {
   return (
-    <a className="bg-black min-h-11 flex items-center cursor-pointer fixed left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="290:772">
+    <a className="bg-black flex items-center cursor-pointer fixed left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="290:772">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[15px] py-[4px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperMobile />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I290:772;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I290:772;152:4098">
             Back
           </p>
         </div>
@@ -184,11 +184,11 @@ function IconWrapperTablet() {
 
 function ButtonTablet() {
   return (
-    <a className="absolute bg-black cursor-pointer left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px]" href="/" target="_self" data-name="Button" data-node-id="290:625">
+    <a className="absolute bg-black flex items-center cursor-pointer left-[10px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[10px]" href="/" target="_self" data-name="Button" data-node-id="290:625">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[32px] py-[4px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperTablet />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I290:625;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I290:625;152:4098">
             Back
           </p>
         </div>
@@ -230,11 +230,11 @@ function IconWrapperDesktop() {
 
 function ButtonDesktop() {
   return (
-    <a className="bg-black min-h-11 flex items-center cursor-pointer fixed left-[20px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[20px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="290:478">
+    <a className="bg-black flex items-center cursor-pointer fixed left-[20px] rounded-[360px] shadow-[0px_2px_0px_0px_#0000000a] top-[20px] z-[9999]" href="/" target="_self" data-name="Button" data-node-id="290:478">
       <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
-        <div className="content-stretch flex gap-[8px] items-center justify-center px-[15px] py-[4px] relative size-full">
+        <div className="content-stretch flex gap-[10px] items-center justify-center px-[22px] py-[11px] relative size-full">
           <IconWrapperDesktop />
-          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[22px] relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" data-node-id="I290:478;152:4098">
+          <p className="[word-break:break-word] font-['Montserrat:SemiBold',sans-serif] font-semibold leading-none relative shrink-0 text-[15px] text-center text-white whitespace-nowrap" data-node-id="I290:478;152:4098">
             Back
           </p>
         </div>
