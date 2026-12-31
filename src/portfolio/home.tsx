@@ -49,17 +49,17 @@ const crmCardCopy = {
   metricLabel: "Design strategy defined",
 };
 
-function PicCardCrm({ className, compact = false }: { className?: string; compact?: boolean }) {
+function PicCardCrm({ className, compact = false, tablet = false }: { className?: string; compact?: boolean; tablet?: boolean }) {
   return (
     <div
       className={`${className || "h-[353px] relative rounded-[8px] w-[529px]"} overflow-hidden bg-size-[100%_100%]`}
       style={{ backgroundImage: picCardGradients.crmConsolidation.default }}
     >
       <CardGradientHoverOverlay backgroundImage={picCardGradients.crmConsolidation.hover} />
-      <div className="relative z-10 flex items-center justify-center size-full">
+      <div className={`relative z-10 flex items-center justify-center size-full box-border ${tablet ? "px-[24px] py-[40px]" : ""}`}>
         <img
           alt="CRM Consolidation dashboard preview"
-          className={`pointer-events-none block size-full object-contain object-center ${compact ? "scale-[1.06]" : "scale-[1.1]"}`}
+          className={`pointer-events-none block object-contain object-center ${tablet ? "h-full w-auto max-w-full" : compact ? "size-full scale-[1.06]" : "size-full scale-[1.1]"}`}
           referrerPolicy="no-referrer"
           src={imgCrmConsolidation}
         />
@@ -98,7 +98,7 @@ function CrmCardTablet() {
   return (
     <a data-case-card="true" className="group bg-white cursor-pointer drop-shadow-[0px_2px_2px_#00000026] relative rounded-[8px] shrink-0 w-full [@media(hover:hover)_and_(pointer:fine)]:cursor-none" href="/case-5" target="_self">
       <div className="content-stretch flex flex-col gap-[24px] items-start p-[24px] relative size-full">
-        <PicCardCrm className="h-[353px] relative rounded-[8px] shrink-0 w-full" />
+        <PicCardCrm className="h-[353px] relative rounded-[8px] shrink-0 w-full" tablet />
         <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start pr-[40px] relative shrink-0 text-[#242424] text-left w-[615px]">
           <h2 className="font-['Montserrat:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[36px] w-full">
             {crmCardCopy.title}
@@ -508,10 +508,10 @@ function AllCardsMobile() {
   return (
     <div className="content-stretch cursor-pointer flex flex-col gap-[64px] items-start py-[24px] relative shrink-0 w-full" data-name="All cards" data-node-id="240:379">
       <Frame19418Mobile />
+      <CrmCardMobile />
       <Frame19423Mobile />
       <Frame19425Mobile />
       <Frame19424Mobile />
-      <CrmCardMobile />
     </div>
   );
 }
@@ -844,10 +844,10 @@ function AllCardsTablet() {
   return (
     <div className="content-stretch flex flex-col gap-[64px] items-start py-[32px] relative shrink-0 w-full" data-name="All cards" data-node-id="240:380">
       <Frame19418Tablet />
+      <CrmCardTablet />
       <Frame19423Tablet />
       <Frame19425Tablet1 />
       <Frame19424Tablet1 />
-      <CrmCardTablet />
       <Frame19426Tablet1 />
     </div>
   );
@@ -1182,10 +1182,10 @@ function AllCardsDesktop() {
   return (
     <div className="content-stretch flex flex-col gap-[64px] items-start py-[64px] relative shrink-0 w-full" data-name="All cards" data-node-id="240:381">
       <Frame19418Desktop />
+      <CrmCardDesktop />
       <Frame19423Desktop />
       <Frame19425Desktop1 />
       <Frame19424Desktop1 />
-      <CrmCardDesktop />
       <Frame19426Desktop1 />
     </div>
   );

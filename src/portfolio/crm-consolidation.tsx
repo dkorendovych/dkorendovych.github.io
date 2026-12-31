@@ -96,31 +96,29 @@ const slideTranslateClasses = [
 
 function DesignVariationsCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
+  const [isAutoStopped, setIsAutoStopped] = useState(false);
 
   useEffect(() => {
-    if (isPaused) return;
+    if (isAutoStopped) return;
     const timer = window.setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % variationSlides.length);
     }, 3500);
     return () => window.clearInterval(timer);
-  }, [isPaused, activeIndex]);
+  }, [isAutoStopped]);
 
   const goPrev = () => {
+    setIsAutoStopped(true);
     setActiveIndex((prev) => (prev - 1 + variationSlides.length) % variationSlides.length);
   };
 
   const goNext = () => {
+    setIsAutoStopped(true);
     setActiveIndex((prev) => (prev + 1) % variationSlides.length);
   };
 
   return (
     <div
       className="mt-2 flex flex-col gap-3"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-      onFocus={() => setIsPaused(true)}
-      onBlur={() => setIsPaused(false)}
       aria-roledescription="carousel"
       aria-label="Dynamics 365 milestone design variations"
     >
@@ -171,7 +169,10 @@ function DesignVariationsCarousel() {
               role="tab"
               aria-selected={isActive}
               aria-label={`Show variation ${index + 1} of ${variationSlides.length}`}
-              onClick={() => setActiveIndex(index)}
+              onClick={() => {
+                setIsAutoStopped(true);
+                setActiveIndex(index);
+              }}
               className={`h-2 cursor-pointer rounded-full transition-all ${
                 isActive ? "w-6 bg-[#005fb8]" : "w-2 bg-black/20 hover:bg-black/40"
               }`}
@@ -477,17 +478,19 @@ export default function CrmConsolidation() {
               UX Research &amp; Evaluation
             </h3>
             <p className="text-[16px] leading-[1.55] text-[#242424]">
-              When I joined the project, several core workflows had already been developed. I conducted moderated usability testing sessions with sales representatives to evaluate the existing experience, identify usability challenges, and gather feedback. The sessions focused on opportunity creation, sales stages, milestones, and stakeholder management. Based on the findings, I created UX review documents highlighting usability issues and recommending improvements to make the experience more intuitive and efficient.
+              I joined the project after several core workflows were built and ran moderated usability testing with sales reps covering opportunity creation, sales stages, milestones, and stakeholder management. I then delivered UX review documents detailing usability issues and actionable improvements.
             </p>
             <p className="text-[16px] leading-[1.55] text-[#242424]">
-              For a more complex project, I needed to understand how users worked with the existing legacy CRM. I identified key user personas and conducted interviews with representatives from each group to understand their workflows, needs, and pain points. These insights helped me incorporate essential functionality from the legacy system into the new design.
+              For a more complex project, I mapped key user personas and interviewed reps from each group to understand how they used the legacy CRM, capturing their workflows, needs, and pain points to bring essential functionality into the new design.
             </p>
           </div>
-          <img
-            src="/assets/aistudio/cpq_research_c9b7cc7b.webp"
-            alt="Legacy CRM user personas and workflow research matrix"
-            className="mt-2 block h-auto w-full rounded-[4px]"
-          />
+          <div className="mt-2 bg-[#a8bfc8] p-8">
+            <img
+              src="/assets/aistudio/cpq_research_c9b7cc7b.webp"
+              alt="Legacy CRM user personas and workflow research matrix"
+              className="block h-auto w-full"
+            />
+          </div>
         </div>
       </section>
 
@@ -531,11 +534,13 @@ export default function CrmConsolidation() {
           <p className="text-[16px] leading-[1.55] text-[#242424]">
             In another example the development team decided to embed a Dashboards Directory page directly from Power BI into Microsoft Dynamics 365. I collaborated with a Power BI developer to create designs that matched the Dynamics interface while staying within Power BI&apos;s technical limitations. The goal was to make the embedded experience feel like a natural part of the CRM.
           </p>
-          <img
-            src="/assets/aistudio/dashboards_homepage_9a62ba0a.webp"
-            alt="Before and after comparison of the embedded Power BI Dashboards Directory matching Microsoft Dynamics 365"
-            className="mt-2 block h-auto w-full"
-          />
+          <div className="mt-2 bg-[#a8bfc8] p-8">
+            <img
+              src="/assets/aistudio/dashboards_homepage_9a62ba0a.webp"
+              alt="Before and after comparison of the embedded Power BI Dashboards Directory matching Microsoft Dynamics 365"
+              className="block h-auto w-full"
+            />
+          </div>
         </div>
       </section>
 
