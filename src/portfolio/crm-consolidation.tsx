@@ -342,6 +342,20 @@ const strategyCards = [
 ];
 
 export default function CrmConsolidation() {
+  const heroVideoRef = useRef<HTMLVideoElement>(null);
+  const demoVideoRef = useRef<HTMLVideoElement>(null);
+
+  const applyPlaybackSpeed = (video: HTMLVideoElement | null, rate: number) => {
+    if (!video) return;
+    video.defaultPlaybackRate = rate;
+    video.playbackRate = rate;
+  };
+
+  useEffect(() => {
+    applyPlaybackSpeed(heroVideoRef.current, 2);
+    applyPlaybackSpeed(demoVideoRef.current, 0.75);
+  }, []);
+
   return (
     <article className="min-h-dvh w-full bg-white font-['Inter',sans-serif] text-[#242424]">
       <BackButton />
@@ -349,10 +363,17 @@ export default function CrmConsolidation() {
       {/* 01. The Project */}
       <section className="w-full bg-white pt-16 pb-16 md:pt-20 md:pb-24">
         <div className="mx-auto flex max-w-[800px] flex-col gap-6 px-6">
-          <img
-            src="/assets/aistudio/Cubes5_cf4a5da1.webp"
-            alt="Illustration showing legacy CRM systems consolidating into Microsoft Dynamics 365 for J&J MedTech"
-            className="mb-8 block h-auto w-full"
+          <video
+            ref={heroVideoRef}
+            src="/assets/aistudio/cubes_no_pulse__2__6d105df0.mp4"
+            autoPlay
+            muted
+            playsInline
+            preload="auto"
+            onLoadedMetadata={(e) => applyPlaybackSpeed(e.currentTarget, 2)}
+            onPlay={(e) => applyPlaybackSpeed(e.currentTarget, 2)}
+            aria-label="Animated illustration showing legacy CRM systems consolidating into Microsoft Dynamics 365 for J&J MedTech"
+            className="mb-8 block aspect-video w-full"
           />
           <div className="flex flex-col gap-3">
             <Eyebrow>01. The Project</Eyebrow>
@@ -551,15 +572,17 @@ export default function CrmConsolidation() {
             For workflows involving more complex interactions, I used Figma Make to build functional, interactive prototypes that demonstrated realistic user experiences. These prototypes were also used during monthly demos to showcase proposed solutions and gather stakeholder feedback.
           </p>
           <video
-            src="/assets/aistudio/dualto_demo_b7921ef7.mp4"
+            ref={demoVideoRef}
+            src="/assets/aistudio/dualto_demo_cropped_70a14b91.mp4"
             controls
             autoPlay
             loop
             muted
             playsInline
             preload="metadata"
+            onLoadedMetadata={(e) => applyPlaybackSpeed(e.currentTarget, 0.75)}
             aria-label="Interactive Figma Make prototype demo of the Dynamics 365 opportunity workflow"
-            className="mt-2 block aspect-video w-full rounded-[4px] border border-black/10 bg-black shadow-[0_2px_12px_rgba(0,0,0,0.06)]"
+            className="mt-2 block aspect-[2560/1230] w-full rounded-[4px] border border-black/10 shadow-[0_2px_12px_rgba(0,0,0,0.06)]"
           />
         </div>
       </section>
