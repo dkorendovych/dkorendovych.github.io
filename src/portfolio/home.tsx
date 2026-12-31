@@ -1,7 +1,7 @@
 // Adapted from the Figma Sites archive (239:146).
 import { CardCursor, Charts, Circuit, scrollToNode } from './interactions';
 import { useActiveBreakpoint } from "./breakpoint";
-import imgCrmConsolidation from '../assets/images/crm_consolidation_mockup.png';
+const imgCrmConsolidation = "/assets/aistudio/butterfly_mockup_1_5c5e74e6.png";
 const imgMDesignSystem = "/assets/6513780ba5e0b61add9ee5e30544f876387f1311.png";
 const imgMWhisper = "/assets/072d487a3a4c14c0199909a025ddaed6cd3fc7f4.png";
 const imgImage79 = "/assets/7ad2fe52ed6f2584db18e8f755dc3353d7cd95f7.png";
@@ -43,10 +43,10 @@ function CardGradientHoverOverlay({ backgroundImage }: { backgroundImage: string
 }
 
 const crmCardCopy = {
-  title: "CRM [Work in progress]",
-  description: "Unified multiple legacy CRM platforms into a single streamlined workspace. Standardized customer records, sales pipelines, and reporting workflows to eliminate duplicate entry and improve team visibility.",
-  metric: "3 → 1",
-  metricLabel: "legacy CRM systems consolidated",
+  title: "CRM + UI Kit",
+  description: "Designed several CRM experiences for Microsoft Dynamics, led the design strategy to consolidate 14 legacy systems, and built a Figma UI Kit.",
+  metric: "14 → 1",
+  metricLabel: "Design strategy defined",
 };
 
 function PicCardCrm({ className, compact = false }: { className?: string; compact?: boolean }) {
@@ -56,17 +56,13 @@ function PicCardCrm({ className, compact = false }: { className?: string; compac
       style={{ backgroundImage: picCardGradients.crmConsolidation.default }}
     >
       <CardGradientHoverOverlay backgroundImage={picCardGradients.crmConsolidation.hover} />
-      <div className="relative z-10 flex flex-row items-center justify-center size-full">
-        <div className={`content-stretch flex items-center justify-center relative size-full ${compact ? "px-[32px] py-[24px]" : "p-[32px]"}`}>
-          <div className="aspect-[921/755] h-full relative shrink-0">
-            <img
-              alt="CRM Consolidation dashboard preview"
-              className="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
-              referrerPolicy="no-referrer"
-              src={imgCrmConsolidation}
-            />
-          </div>
-        </div>
+      <div className="relative z-10 flex items-center justify-center size-full">
+        <img
+          alt="CRM Consolidation dashboard preview"
+          className={`pointer-events-none block size-full object-contain object-center ${compact ? "scale-[1.06]" : "scale-[1.1]"}`}
+          referrerPolicy="no-referrer"
+          src={imgCrmConsolidation}
+        />
       </div>
     </div>
   );

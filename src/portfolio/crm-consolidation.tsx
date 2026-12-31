@@ -46,6 +46,23 @@ function SolutionBadge() {
   );
 }
 
+function CubeBullet() {
+  return (
+    <svg
+      width="32"
+      height="32"
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className="mt-[2px] shrink-0"
+    >
+      <polygon points="12,2 21,7 12,12 3,7" fill="#66b2ff" />
+      <polygon points="3,7 12,12 12,22 3,17" fill="#1a84e8" />
+      <polygon points="21,7 12,12 12,22 21,17" fill="#005fb8" />
+    </svg>
+  );
+}
+
 const variationSlides = [
   {
     src: "/assets/aistudio/ottava_milestones_01_fbac31fc.webp",
@@ -329,8 +346,13 @@ export default function CrmConsolidation() {
       <BackButton />
 
       {/* 01. The Project */}
-      <section className="w-full bg-white pt-24 pb-16 md:pt-32 md:pb-24">
+      <section className="w-full bg-white pt-16 pb-16 md:pt-20 md:pb-24">
         <div className="mx-auto flex max-w-[800px] flex-col gap-6 px-6">
+          <img
+            src="/assets/aistudio/Cubes5_cf4a5da1.webp"
+            alt="Illustration showing legacy CRM systems consolidating into Microsoft Dynamics 365 for J&J MedTech"
+            className="mb-8 block h-auto w-full"
+          />
           <div className="flex flex-col gap-3">
             <Eyebrow>01. The Project</Eyebrow>
             <h1 className="text-[32px] font-bold leading-[1.2] tracking-[-0.02em] text-black md:text-[38px]">
@@ -381,13 +403,14 @@ export default function CrmConsolidation() {
           <div className="flex flex-col gap-4">
             {strategyCards.map((item) => (
               <div key={item.title} className="bg-[#e0f4fc] px-6 py-6 md:px-8 md:py-7">
-                <ul className="list-disc pl-4 text-[15px] leading-[1.55] text-[#1a1a1a]">
-                  <li>
+                <div className="flex items-start gap-4 text-[15px] leading-[1.55] text-[#1a1a1a]">
+                  <CubeBullet />
+                  <div>
                     <strong className="font-bold text-black">{item.title}</strong>
                     <br />
                     {item.description}
-                  </li>
-                </ul>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
@@ -421,7 +444,7 @@ export default function CrmConsolidation() {
             </p>
           </div>
         </div>
-        <div className="mx-auto mt-8 max-w-[1216px] px-6">
+        <div className="mx-auto mt-8 max-w-[800px] px-6">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             <img
               src="/assets/aistudio/fluent_cover_8568d865.webp"
@@ -583,13 +606,14 @@ export default function CrmConsolidation() {
           <div className="flex flex-col gap-4">
             {takeaways.map((item) => (
               <div key={item.title} className="bg-[#e0f4fc] px-6 py-6 md:px-8 md:py-7">
-                <ul className="list-disc pl-4 text-[15px] leading-[1.55] text-[#1a1a1a]">
-                  <li>
+                <div className="flex items-start gap-4 text-[15px] leading-[1.55] text-[#1a1a1a]">
+                  <CubeBullet />
+                  <div>
                     <strong className="font-bold text-black">{item.title}</strong>
                     <br />
                     {item.description}
-                  </li>
-                </ul>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
