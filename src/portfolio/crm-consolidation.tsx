@@ -97,14 +97,32 @@ const slideTranslateClasses = [
 function DesignVariationsCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isAutoStopped, setIsAutoStopped] = useState(false);
+  const [isInView, setIsInView] = useState(false);
+  const carouselRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (isAutoStopped) return;
+    const node = carouselRef.current;
+    if (!node || typeof IntersectionObserver === "undefined") {
+      setIsInView(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsInView(entry.isIntersecting);
+      },
+      { threshold: 0.25 },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (isAutoStopped || !isInView) return;
     const timer = window.setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % variationSlides.length);
     }, 3500);
     return () => window.clearInterval(timer);
-  }, [isAutoStopped]);
+  }, [isAutoStopped, isInView]);
 
   const goPrev = () => {
     setIsAutoStopped(true);
@@ -118,6 +136,7 @@ function DesignVariationsCarousel() {
 
   return (
     <div
+      ref={carouselRef}
       className="mt-2 flex flex-col gap-3"
       aria-roledescription="carousel"
       aria-label="Dynamics 365 milestone design variations"
